@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Supa Strikas: The Strategy Behind a Global African IP</title>
+  <meta name="description" content="An interactive case study on Supa Strikas and what it teaches about African IP, advertainment, distribution, and value capture." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            stone: { 50:"#fafaf9",100:"#f5f5f4",200:"#e7e5e4",300:"#d6d3d1",500:"#78716c",600:"#57534e",700:"#44403c",800:"#292524",900:"#1c1917" },
+            red: { 700:"#b91c1c", 800:"#991b1b" },
+          },
+          fontFamily: { sans:["Inter","system-ui","sans-serif"], serif:["Merriweather","Georgia","serif"] },
+          boxShadow: { soft:"0 10px 30px rgba(28,25,23,0.06)" },
+        },
+      },
+    };
+  </script>
+  <style>
+    .hide-scroll::-webkit-scrollbar{display:none}.hide-scroll{-ms-overflow-style:none;scrollbar-width:none}
+    .tab-btn{border-left:4px solid transparent;transition:all 0.2s ease}
+    .tab-btn.active{background-color:#f5f5f4;border-left-color:#b91c1c;color:#1c1917;font-weight:600}
+    .content-section{display:none;animation:fadeIn 0.25s ease-in-out}.content-section.active{display:block}
+    .chart-wrap{position:relative;width:100%;max-width:700px;margin:0 auto;height:340px}
+    @media(min-width:768px){.chart-wrap{height:400px}}
+    @keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+  </style>
+</head>
+<body class="bg-stone-100 text-stone-800 font-sans antialiased h-screen flex overflow-hidden">
+  <nav class="hidden md:flex w-72 bg-white border-r border-stone-200 flex-col shadow-sm">
+    <div class="px-6 py-6 border-b border-stone-200">
+      <p class="text-xs uppercase tracking-[0.2em] text-red-700 font-semibold mb-2">Case Study</p>
+      <h1 class="text-2xl font-bold text-stone-900 leading-tight">Supa Strikas<span class="block text-sm font-normal text-stone-500 mt-1">The strategy behind a global African IP</span></h1>
+    </div>
+    <div class="flex-1 overflow-y-auto hide-scroll py-4">
+      <button class="tab-btn active w-full text-left px-6 py-3 text-sm text-stone-600 hover:bg-stone-50" data-target="overview">Overview</button>
+      <button class="tab-btn w-full text-left px-6 py-3 text-sm text-stone-600 hover:bg-stone-50" data-target="engine">1. Origins &amp; IP Engine</button>
+      <button class="tab-btn w-full text-left px-6 py-3 text-sm text-stone-600 hover:bg-stone-50" data-target="model">2. The Hybrid Model</button>
+      <button class="tab-btn w-full text-left px-6 py-3 text-sm text-stone-600 hover:bg-stone-50" data-target="scale">3. Scale &amp; Exit</button>
+      <button class="tab-btn w-full text-left px-6 py-3 text-sm text-stone-600 hover:bg-stone-50" data-target="playbook">4. The Playbook</button>
+    </div>
+    <div class="px-6 py-4 border-t border-stone-200 space-y-2">
+      <p class="text-xs text-stone-400">Interactive thought leadership article</p>
+      <a href="https://docs.google.com/document/d/1-ssUTK5sMnYVxiNMFXT9bK82FV3hfo4Nt5mM9LN8iQc/edit?tab=t.0" target="_blank" class="block w-full text-center text-xs font-semibold bg-red-700 hover:bg-red-800 text-white rounded-lg px-3 py-2 transition-colors">Read the Full Report &#8594;</a>
+    </div>
+  </nav>
+  <div class="md:hidden fixed top-0 left-0 right-0 z-20 bg-white border-b border-stone-200 px-4 py-4">
+    <div class="flex items-center justify-between gap-4">
+      <div>
+        <p class="text-[11px] uppercase tracking-[0.2em] text-red-700 font-semibold">Case Study</p>
+        <h1 class="text-lg font-bold text-stone-900">Supa Strikas</h1>
+      </div>
+      <select id="mobile-nav" class="bg-stone-100 border border-stone-300 text-stone-800 text-sm rounded-md px-3 py-2">
+        <option value="overview">Overview</option>
+        <option value="engine">1. Origins &amp; IP Engine</option>
+        <option value="model">2. The Hybrid Model</option>
+        <option value="scale">3. Scale &amp; Exit</option>
+        <option value="playbook">4. The Playbook</option>
+      </select>
+    </div>
+  </div>
+  <main class="flex-1 overflow-y-auto hide-scroll w-full mt-20 md:mt-0">
+    <div class="max-w-5xl mx-auto px-6 md:px-12 py-10 md:py-14 pb-24">
+      <section id="overview" class="content-section active">
+        <div class="max-w-4xl">
+          <p class="text-red-700 font-semibold tracking-wide text-sm uppercase mb-3">Executive Summary</p>
+          <h2 class="text-4xl md:text-5xl font-serif font-bold text-stone-900 leading-tight mb-6">The strategy behind one of Africa&#8217;s most instructive IP success stories</h2>
+          <p class="text-lg md:text-xl text-stone-600 leading-relaxed max-w-3xl mb-8">Most people remember <em>Supa Strikas</em> as a football comic or cartoon. What makes it worth revisiting today is that it offers one of the clearest case studies in how African creators can build scalable intellectual property by combining universal themes, brand funding, and unconventional distribution.</p>
+          <p class="text-base md:text-lg text-stone-700 leading-relaxed max-w-3xl">By the time it was acquired in 2019, the franchise had evolved from a Cape Town comic into a high-value asset as part of a multi-billion dollar kids content portfolio. What matters here is not just that it succeeded, but how it succeeded: through a disciplined sponsorship-first model that sidestepped traditional gatekeepers and built audience scale before many African creators had access to conventional media financing.</p>
+        </div>
+        <div class="mt-8 mb-2">
+          <a href="https://docs.google.com/document/d/1-ssUTK5sMnYVxiNMFXT9bK82FV3hfo4Nt5mM9LN8iQc/edit?tab=t.0" target="_blank" class="inline-flex items-center gap-2 bg-red-700 hover:bg-red-800 text-white font-semibold text-sm px-5 py-3 rounded-xl transition-colors shadow-soft">Read the Full Report &#8594;</a>
+        </div>
+        <div class="mt-6 bg-white border border-stone-200 rounded-2xl p-7 md:p-8 shadow-soft">
+          <h3 class="text-xl font-bold text-stone-900 mb-6">Key Takeaways</h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="flex gap-3"><div class="text-red-700 font-bold mt-0.5">01</div><div><h4 class="font-semibold text-stone-900 mb-1">Universal Engine</h4><p class="text-sm text-stone-600">Football gave the franchise a globally understood emotional and cultural framework.</p></div></div>
+            <div class="flex gap-3"><div class="text-red-700 font-bold mt-0.5">02</div><div><h4 class="font-semibold text-stone-900 mb-1">Monetise Before Scaling</h4><p class="text-sm text-stone-600">Brand integrations helped underwrite production and distribution before broadcast scale arrived.</p></div></div>
+            <div class="flex gap-3"><div class="text-red-700 font-bold mt-0.5">03</div><div><h4 class="font-semibold text-stone-900 mb-1">Build Once, Localise Broadly</h4><p class="text-sm text-stone-600">A stable visual world made the property adaptable across language and market contexts.</p></div></div>
+            <div class="flex gap-3"><div class="text-red-700 font-bold mt-0.5">04</div><div><h4 class="font-semibold text-stone-900 mb-1">Distribution Is Strategy</h4><p class="text-sm text-stone-600">Newspaper inserts, then broadcast, then digital, created a ladder of reach.</p></div></div>
+            <div class="flex gap-3 md:col-span-2"><div class="text-red-700 font-bold mt-0.5">05</div><div><h4 class="font-semibold text-stone-900 mb-1">The Exit Matters, But So Does Value Capture</h4><p class="text-sm text-stone-600">The acquisition proved African-origin IP can travel globally, but it also raised questions about how much of that value remains with creators.</p></div></div>
+          </div>
+        </div>
+      </section>
+      <section id="engine" class="content-section">
+        <div class="max-w-4xl mb-10">
+          <p class="text-red-700 font-semibold tracking-wide text-sm uppercase mb-2">Section 1</p>
+          <h2 class="text-3xl md:text-4xl font-serif font-bold text-stone-900 mb-4">Origins &amp; the IP Engine</h2>
+          <p class="text-lg text-stone-600 leading-relaxed">Supa Strikas emerged from South Africa in the early 2000s with a simple but strategic premise: use football as a narrative engine powerful enough to travel across markets without losing commercial or cultural relevance.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start mb-10">
+          <div class="space-y-4 text-stone-700 leading-relaxed">
+            <p>Created by Andrew Smith, the franchise began as a comic rooted in a clear market observation: there was room for youth entertainment built around football culture rather than around purely educational or issue-based storytelling.</p>
+            <p><strong class="text-stone-900">The real insight:</strong> football already came with built-in infrastructure. It had audience passion, cross-border familiarity, and immediate aspirational value. That made it a far more scalable storytelling engine than a niche or heavily localized premise.</p>
+            <p>What this reveals is that the franchise&#8217;s core strength was not simply its African identity, but its ability to pair that identity with a globally legible format.</p>
+          </div>
+          <div class="bg-white border border-stone-200 rounded-2xl p-6 shadow-soft">
+            <h3 class="text-base font-semibold text-stone-900 mb-3 text-center">The Scalability Matrix</h3>
+            <div class="chart-wrap h-[280px] md:h-[340px]"><canvas id="engineChart"></canvas></div>
+            <p class="text-xs text-stone-500 mt-3 text-center">Conceptual breakdown of the IP&#8217;s strategic design.</p>
+          </div>
+        </div>
+        <div class="bg-stone-50 border border-stone-200 rounded-2xl p-7">
+          <h3 class="text-xl font-bold text-stone-900 mb-3">A culturally adaptable system</h3>
+          <p class="text-stone-700 leading-relaxed">The franchise was designed to be recognizable and consistent at its core while remaining flexible in presentation. Its world, team identity, and character archetypes stayed stable, while dubbing, language, and cultural adaptation helped the property feel more local in different markets. That balance between consistency and flexibility is one of the clearest reasons the brand could travel.</p>
+        </div>
+      </section>
+      <section id="model" class="content-section">
+        <div class="max-w-4xl mb-10">
+          <p class="text-red-700 font-semibold tracking-wide text-sm uppercase mb-2">Section 2</p>
+          <h2 class="text-3xl md:text-4xl font-serif font-bold text-stone-900 mb-4">The Hybrid Business Model</h2>
+          <p class="text-lg text-stone-600 leading-relaxed">One of the most useful ways to understand Supa Strikas is as an early and effective example of a sponsorship-driven advertainment model in African media.</p>
+        </div>
+        <div class="bg-white border border-stone-200 rounded-2xl p-7 md:p-8 shadow-soft mb-8">
+          <p class="text-stone-700 leading-relaxed"><strong class="text-stone-900">The real shift:</strong> rather than relying primarily on direct sales or waiting for broadcaster commissions, the creators treated the property as a brand platform from the beginning. Integrations with partners such as Caltex and KFC did more than advertise products. They helped fund the system that allowed the franchise to reach scale.</p>
+        </div>
+        <div class="bg-stone-900 rounded-2xl p-7 md:p-8 text-white shadow-soft">
+          <h3 class="text-xl font-bold mb-2 text-center">Revenue Model Comparison</h3>
+          <p class="text-sm text-stone-300 text-center mb-8">Click each card to compare how Supa Strikas differed from a more traditional comics model.</p>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <button id="btn-trad" class="text-left bg-stone-800 hover:bg-stone-700 rounded-xl p-6 transition-colors">
+              <div class="text-3xl mb-3">&#128214;</div>
+              <h4 class="font-bold text-lg mb-2">Traditional comic model</h4>
+              <div id="content-trad" class="hidden text-sm text-stone-300 border-t border-stone-600 pt-4 mt-4 space-y-2">
+                <p><strong>Primary revenue:</strong> direct sales to readers.</p>
+                <p><strong>Advertising:</strong> usually separated from the story itself.</p>
+                <p><strong>Distribution:</strong> constrained by retail footprint and consumer spend.</p>
+                <p><strong>Growth pattern:</strong> slower and more dependent on hit-driven demand.</p>
+              </div>
+            </button>
+            <button id="btn-supa" class="text-left bg-red-800 hover:bg-red-700 rounded-xl p-6 transition-colors">
+              <div class="text-3xl mb-3">&#129309;</div>
+              <h4 class="font-bold text-lg mb-2">Supa Strikas advertainment model</h4>
+              <div id="content-supa" class="hidden text-sm text-red-100 border-t border-red-600 pt-4 mt-4 space-y-2">
+                <p><strong>Primary revenue:</strong> sponsorship and brand partnerships.</p>
+                <p><strong>Advertising:</strong> integrated into the narrative world.</p>
+                <p><strong>Distribution:</strong> subsidized scale through partner-supported channels.</p>
+                <p><strong>Growth pattern:</strong> faster audience building because funding supported reach.</p>
+              </div>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section id="scale" class="content-section">
+        <div class="max-w-4xl mb-10">
+          <p class="text-red-700 font-semibold tracking-wide text-sm uppercase mb-2">Section 3</p>
+          <h2 class="text-3xl md:text-4xl font-serif font-bold text-stone-900 mb-4">Scale, Transition &amp; Exit</h2>
+          <p class="text-lg text-stone-600 leading-relaxed">The growth of Supa Strikas was not a single leap. It was a sequence: print reach, animation, broadcast distribution, and then digital relevance.</p>
+        </div>
+        <div class="bg-white border border-stone-200 rounded-2xl p-6 md:p-8 shadow-soft mb-10">
+          <h3 class="text-lg font-bold text-stone-900 mb-4">Media format evolution</h3>
+          <div class="chart-wrap"><canvas id="scaleChart"></canvas></div>
+          <p class="text-xs text-stone-500 mt-4 text-center">Illustrative view of how the franchise appears to have evolved across media over time.</p>
+        </div>
+        <div class="space-y-5 text-stone-700 leading-relaxed mb-10">
+          <p>The move into animation around 2008 materially increased the property&#8217;s value. It created a more portable format, opened access to syndication, and made it easier for the franchise to live inside global broadcast ecosystems. From there, digital platforms such as YouTube extended its lifespan and widened its discoverability.</p>
+          <p>It was reported to have reached over a million readers in print and later circulated through broadcast and digital distribution across dozens of countries. That progression matters because it shows how the IP moved from regional logistics to global infrastructure.</p>
+          <p>In 2019, Supa Strikas was acquired by Moonbug Entertainment. It later saw further distribution through Disney networks, including in key markets like India. Taken together, those developments suggest the franchise had become attractive not only as content, but as a scalable library asset with proven cross-market appeal.</p>
+        </div>
+        <div class="bg-red-50 border border-red-200 rounded-2xl p-7 md:p-8 shadow-soft">
+          <h3 class="text-2xl font-bold text-red-900 mb-3">The Missing Piece: Where Did the Value Go?</h3>
+          <p class="text-red-800 mb-4 leading-relaxed">This is where the Supa Strikas story becomes especially instructive for creators.</p>
+          <div class="space-y-4 text-sm md:text-base text-red-900 leading-relaxed">
+            <p>While the acquisition is clearly a milestone for African-origin IP, the financial terms were not publicly disclosed. There is also little public transparency around how much of the final value flowed back to the original creators and early stakeholders.</p>
+            <p class="font-semibold text-lg border-t border-red-200 pt-4">Building a successful IP and capturing its value are not the same thing.</p>
+            <p>That distinction matters. A franchise can generate enormous cultural visibility and significant ecosystem value while still leaving important questions unanswered about ownership, dilution, and creator upside. For today&#8217;s producers, the lesson is not just to build an audience, but to think carefully about the structures that determine who benefits at exit.</p>
+          </div>
+        </div>
+      </section>
+      <section id="playbook" class="content-section">
+        <div class="max-w-4xl mb-10">
+          <p class="text-red-700 font-semibold tracking-wide text-sm uppercase mb-2">Section 4</p>
+          <h2 class="text-3xl md:text-4xl font-serif font-bold text-stone-900 mb-4">The Playbook for African IP</h2>
+          <p class="text-lg text-stone-600 leading-relaxed">The Supa Strikas case is useful not because it can be copied exactly, but because it reveals a strategic pattern creators can adapt.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10">
+          <div class="bg-white border border-stone-200 rounded-2xl p-7 shadow-soft">
+            <h3 class="font-bold text-lg text-stone-900 mb-4">What to replicate</h3>
+            <ul class="space-y-4 text-sm text-stone-700">
+              <li><strong>Universal core:</strong> build around a premise the world already understands.</li>
+              <li><strong>Alternative funding:</strong> use brand or commercial partnerships where traditional financing is scarce.</li>
+              <li><strong>Serialized world-building:</strong> create a franchise system, not just a single title.</li>
+            </ul>
+          </div>
+          <div class="bg-stone-900 rounded-2xl p-7 shadow-soft">
+            <h3 class="font-bold text-lg text-white mb-4">What to do differently now</h3>
+            <ul class="space-y-4 text-sm text-stone-300">
+              <li><strong>Go digital earlier:</strong> direct audience platforms now provide proof points that broadcasters once controlled.</li>
+              <li><strong>Protect ownership:</strong> negotiate structures that preserve long-term creator upside.</li>
+              <li><strong>Think about exit from day one:</strong> distribution power and equity terms matter as much as creative quality.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="overflow-x-auto bg-white border border-stone-200 rounded-2xl shadow-soft mb-14">
+          <table class="w-full text-left border-collapse min-w-[700px]">
+            <thead><tr class="bg-stone-50 border-b border-stone-200"><th class="p-4 text-sm font-bold text-stone-900">Category</th><th class="p-4 text-sm font-bold text-stone-900">Supa Strikas</th><th class="p-4 text-sm font-bold text-stone-900">Marvel / DC</th><th class="p-4 text-sm font-bold text-stone-900">Modern YouTube Brands</th></tr></thead>
+            <tbody class="text-sm text-stone-600">
+              <tr class="border-b border-stone-100"><td class="p-4 font-semibold text-stone-700">Origin platform</td><td class="p-4">Ad-supported print</td><td class="p-4">Direct-sale print</td><td class="p-4">Digital video / shorts</td></tr>
+              <tr class="border-b border-stone-100"><td class="p-4 font-semibold text-stone-700">Core monetisation</td><td class="p-4">Narrative brand integration</td><td class="p-4">Sales, licensing, merchandising</td><td class="p-4">Platform revenue, sponsors, merch</td></tr>
+              <tr><td class="p-4 font-semibold text-stone-700">Scaling path</td><td class="p-4">Print to TV to digital</td><td class="p-4">Print to film and franchise universe</td><td class="p-4">Web to products and streaming extensions</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="text-center py-8">
+          <h3 class="text-2xl md:text-3xl font-serif font-bold text-stone-900 italic">Are you building a story &#8212; or building an asset?</h3>
+        </div>
+      </section>
+    </div>
+  </main>
+  <script>
+    const tabBtns=document.querySelectorAll(".tab-btn"),sections=document.querySelectorAll(".content-section"),mobileNav=document.getElementById("mobile-nav"),mainEl=document.querySelector("main");
+    function switchTab(t){sections.forEach(s=>s.classList.remove("active"));tabBtns.forEach(b=>b.classList.remove("active"));const s=document.getElementById(t);if(s)s.classList.add("active");tabBtns.forEach(b=>{if(b.dataset.target===t)b.classList.add("active")});if(mobileNav)mobileNav.value=t;if(mainEl)mainEl.scrollTo({top:0,behavior:"smooth"})}
+    tabBtns.forEach(b=>b.addEventListener("click",()=>switchTab(b.dataset.target)));
+    if(mobileNav)mobileNav.addEventListener("change",e=>switchTab(e.target.value));
+    function toggleCard(a,b){const el=document.getElementById(a),bl=document.getElementById(b);if(!el||!bl)return;el.classList.toggle("hidden",!el.classList.contains("hidden")?true:false);bl.classList.add("hidden")}
+    document.getElementById("btn-trad").addEventListener("click",()=>{const a=document.getElementById("content-trad"),b=document.getElementById("content-supa");a.classList.toggle("hidden");b.classList.add("hidden")});
+    document.getElementById("btn-supa").addEventListener("click",()=>{const a=document.getElementById("content-supa"),b=document.getElementById("content-trad");a.classList.toggle("hidden");b.classList.add("hidden")});
+    function initCharts(){
+      Chart.defaults.font.family="'Inter',system-ui,sans-serif";Chart.defaults.color="#57534e";
+      const ec=document.getElementById("engineChart");
+      if(ec)new Chart(ec,{type:"doughnut",data:{labels:["Universal engine","Character archetypes","Cultural adaptability","Local nuance"],datasets:[{data:[45,25,20,10],backgroundColor:["#b91c1c","#292524","#78716c","#d6d3d1"],borderWidth:0,hoverOffset:4}]},options:{responsive:true,maintainAspectRatio:false,cutout:"68%",plugins:{legend:{position:"right",labels:{boxWidth:12,font:{size:11}}},tooltip:{callbacks:{label:c=>c.label+": "+c.parsed+"%"}}}}});
+      const sc=document.getElementById("scaleChart");
+      if(sc)new Chart(sc,{type:"bar",data:{labels:["2001–2005","2006–2010","2011–2015","2016–2020"],datasets:[{label:"Print",data:[100,60,30,10],backgroundColor:"#d6d3d1",stack:"media"},{label:"Broadcast / animation",data:[0,40,60,50],backgroundColor:"#78716c",stack:"media"},{label:"Digital",data:[0,0,10,40],backgroundColor:"#b91c1c",stack:"media"}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{position:"top",labels:{boxWidth:12,font:{size:12}}},tooltip:{mode:"index",intersect:false}},scales:{x:{stacked:true,grid:{display:false}},y:{stacked:true,display:false}}}});
+    }
+    window.addEventListener("load",initCharts);
+  </script>
+</body>
+</html>
